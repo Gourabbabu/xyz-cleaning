@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="XYZ Cleaning - Premium residential, office, and deep cleaning services. A cleaner space, a better life. Book your spotless space today.">
+    <title>XYZ Cleaning | Professional Cleaning Services</title>
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3a6 6 0 0 0-9 9h18a6 6 0 0 0-9-9z"/>
+                    <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/>
+                    <path d="m12 12 3 4"/>
+                    <path d="m12 12-3 4"/>
+                </svg>
+                <span>XYZ Cleaning</span>
+            </a>
+            
+            <nav class="nav-links-desktop" id="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#before-after" class="nav-link">Before & After</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#why-us" class="nav-link">Why Choose Us</a>
+                <a href="#how-it-works" class="nav-link">How it Works</a>
+                <a href="#contact" class="nav-btn">Book Now</a>
+            </nav>
+
+            <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav">
+        <div class="mobile-nav-links">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#before-after" class="mobile-link">Before & After</a>
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#pricing" class="mobile-link">Pricing</a>
+            <a href="#why-us" class="mobile-link">Why Choose Us</a>
+            <a href="#how-it-works" class="mobile-link">How it Works</a>
+            <a href="#contact" class="mobile-btn">Book Online</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="sparkle-icon">✨</span>
+                        <span>100% Satisfaction Guarantee</span>
+                    </div>
+                    <h1 class="hero-title">A Cleaner Space,<br><span class="highlight-text">A Better Life</span></h1>
+                    <p class="hero-subtitle">Experience the ultimate freshness. XYZ Cleaning delivers pristine residential, office, and deep cleaning services tailored perfectly to your schedule and budget.</p>
+                    <div class="hero-ctas">
+                        <a href="#pricing" class="btn-primary" id="hero-cta-quote">Get a Free Quote</a>
+                        <a href="#services" class="btn-secondary" id="hero-cta-services">Our Services</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">5k+</span>
+                            <span class="stat-label">Happy Homes</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">99.8%</span>
+                            <span class="stat-label">Rating Score</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">50+</span>
+                            <span class="stat-label">Expert Cleaners</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-img-backdrop"></div>
+                    <div class="hero-floating-card card-1">
+                        <svg class="icon-mint" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                        <div>
+                            <h4>Eco-Friendly Products</h4>
+                            <p>Safe for kids & pets</p>
+                        </div>
+                    </div>
+                    <div class="hero-floating-card card-2">
+                        <svg class="icon-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                        <div>
+                            <h4>Zero Hidden Fees</h4>
+                            <p>Transparent Pricing</p>
+                        </div>
+                    </div>
+                    <!-- Background circle decoration -->
+                    <div class="circle-decorator c1"></div>
+                    <div class="circle-decorator c2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Before & After Section -->
+        <section class="before-after-section" id="before-after">
+            <div class="section-header">
+                <span class="sub-heading">Visual Proof</span>
+                <h2 class="section-title">See the <span class="highlight-text">XYZ Difference</span></h2>
+                <p class="section-desc">Drag the interactive slider to see how our professional team sweeps away clutter and dirt, leaving homes completely glowing.</p>
+            </div>
+            
+            <div class="slider-wrapper">
+                <div class="slider-container" id="before-after-slider">
+                    <!-- Clean Image (Background) -->
+                    <img src="images/kitchen_after.png" alt="Clean Sparkling Kitchen After Professional Cleaning" class="slider-image image-after" loading="lazy">
+                    
+                    <!-- Dirty Image (Foreground - Resized dynamically) -->
+                    <div class="image-before-wrapper" id="before-img-wrap">
+                        <img src="images/kitchen_before.png" alt="Messy Cluttered Kitchen Before Professional Cleaning" class="slider-image image-before" loading="lazy">
+                    </div>
+                    
+                    <!-- Labels -->
+                    <span class="slider-label before-label">Before</span>
+                    <span class="slider-label after-label">After</span>
+                    
+                    <!-- Handle -->
+                    <div class="slider-handle" id="slider-handle">
+                        <div class="handle-line"></div>
+                        <div class="handle-button">
+                            <svg class="handle-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                <polyline points="15 18 9 12 15 6"/>
+                            </svg>
+                            <svg class="handle-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                                <polyline points="9 18 15 12 9 6"/>
+                            </svg>
+                        </div>
+                        <div class="handle-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="section-header">
+                <span class="sub-heading">What We Do</span>
+                <h2 class="section-title">Professional Services <span class="highlight-text">Tailored For You</span></h2>
+                <p class="section-desc">We offer dynamic, high-quality cleaning standards across all services, ensuring pristine, healthy environments.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon-bg bg-blue">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                            <polyline points="9 22 9 12 15 12 15 22"/>
+                        </svg>
+                    </div>
+                    <h3>Residential Cleaning</h3>
+                    <p class="service-card-desc">Keep your home fresh, clean, and healthy. We sweep, dust, vacuum, and sanitize all spaces including bedrooms, kitchens, and living rooms.</p>
+                    <ul class="service-features">
+                        <li>Dusting & vacuuming</li>
+                        <li>Kitchen & bath sanitation</li>
+                        <li>Trash removal</li>
+                    </ul>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card highlighted">
+                    <div class="service-tag">Most Popular</div>
+                    <div class="service-icon-bg bg-mint">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            <path d="M2 12h20"/>
+                        </svg>
+                    </div>
+                    <h3>Deep Cleaning</h3>
+                    <p class="service-card-desc">For spaces that need extra care. We target grime build-ups, behind-appliance areas, baseboards, window sills, and heavy sanitization.</p>
+                    <ul class="service-features">
+                        <li>Inside oven & fridge</li>
+                        <li>Baseboard scrub-down</li>
+                        <li>Tile grout scrub</li>
+                    </ul>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon-bg bg-blue">
+                        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                        </svg>
+                    </div>
+                    <h3>Office Cleaning</h3>
+                    <p class="service-card-desc">Enhance productivity in a sparkling workspace. Tailored office cleaning covering workstations, breakrooms, and lobbies.</p>
+                    <ul class="service-features">
+                        <li>Desk & keyboard sanitizing</li>
+                        <li>Common room scrub</li>
+                        <li>Flexible after-hours schedules</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Calculator Section -->
+        <section class="pricing-section" id="pricing">
+            <div class="section-header">
+                <span class="sub-heading">Simple Estimates</span>
+                <h2 class="section-title">Transparent <span class="highlight-text">Pricing Calculator</span></h2>
+                <p class="section-desc">Estimate your custom cleaning price instantly. Pick your bedroom size, frequency, and service tier to get started.</p>
+            </div>
+            
+            <div class="pricing-container">
+                <!-- Calculator Controls -->
+                <div class="calc-box">
+                    <div class="calc-group">
+                        <label class="calc-label">1. Choose Service Type</label>
+                        <div class="service-selector" id="calc-service-type">
+                            <button class="selector-btn active" data-service="standard">
+                                <span>Standard Clean</span>
+                            </button>
+                            <button class="selector-btn" data-service="deep">
+                                <span>Deep Clean</span>
+                            </button>
+                            <button class="selector-btn" data-service="move">
+                                <span>Move In / Out</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="calc-group">
+                        <label class="calc-label">2. Home Size (<span id="bedroom-count-display">3</span> Bedrooms)</label>
+                        <div class="range-slider-container">
+                            <input type="range" id="bedroom-slider" min="1" max="6" value="3" class="slider-input">
+                            <div class="slider-ticks">
+                                <span>1 Bed</span>
+                                <span>2 Bed</span>
+                                <span>3 Bed</span>
+                                <span>4 Bed</span>
+                                <span>5 Bed</span>
+                                <span>6+ Bed</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="calc-group">
+                        <label class="calc-label">3. Cleaning Frequency</label>
+                        <div class="frequency-selector" id="calc-frequency">
+                            <button class="freq-btn" data-discount="0" data-freq="onetime">One-Time</button>
+                            <button class="freq-btn active" data-discount="0.2" data-freq="weekly">Weekly <span class="save-badge">Save 20%</span></button>
+                            <button class="freq-btn" data-discount="0.1" data-freq="biweekly">Bi-Weekly <span class="save-badge">Save 10%</span></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Calculator Results Card -->
+                <div class="price-card">
+                    <h3 class="price-card-title">Estimated Pricing</h3>
+                    <div class="price-display-wrapper">
+                        <span class="currency">$</span>
+                        <span class="price-val" id="price-number">140</span>
+                        <span class="frequency-sub" id="price-freq-sub">/ visit</span>
+                    </div>
+                    
+                    <div class="price-divider"></div>
+                    
+                    <ul class="price-inclusions" id="calc-inclusions">
+                        <li><span class="check-icon">✓</span> <span id="inclusion-service-desc">Standard dusting & vacuuming</span></li>
+                        <li><span class="check-icon">✓</span> <span id="inclusion-bed-desc">Up to 3 Bedrooms cleaned</span></li>
+                        <li><span class="check-icon">✓</span> Bathrooms & Kitchen scrubbed</li>
+                        <li><span class="check-icon">✓</span> Eco-friendly supplies included</li>
+                        <li><span class="check-icon">✓</span> Full insurance and bonding coverage</li>
+                    </ul>
+                    
+                    <a href="#contact" class="book-calc-btn">Book Cleaning Service</a>
+                    <p class="calc-helper-text">Prices are estimated. Final price may vary slightly based on specific home conditions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-us-section" id="why-us">
+            <div class="why-container">
+                <div class="why-visual">
+                    <div class="badge-round">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                        <span>Top Rated In City</span>
+                    </div>
+                    <!-- Background aesthetic layout with overlapping design shapes -->
+                    <div class="why-bg-grid">
+                        <div class="why-grid-item text-grid">
+                            <h3>99.9%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                        <div class="why-grid-item img-grid-1"></div>
+                        <div class="why-grid-item img-grid-2"></div>
+                        <div class="why-grid-item highlight-grid">
+                            <h4>Certified</h4>
+                            <p>Eco Products</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="why-content">
+                    <span class="sub-heading">Why Choose Us</span>
+                    <h2 class="section-title">Designed to Deliver <span class="highlight-text">Spotless Peace of Mind</span></h2>
+                    <p class="why-intro-text">At XYZ Cleaning, we aren't just cleaning homes; we're creating environments where you can thrive, breathe, and unwind.</p>
+                    
+                    <div class="features-list">
+                        <!-- Feature 1 -->
+                        <div class="feature-item">
+                            <div class="feature-icon-wrapper">
+                                <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Expertly Trained Cleaners</h4>
+                                <p>Every cleaner is background-checked, vetted, and goes through intensive training to ensure the highest reliability.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 2 -->
+                        <div class="feature-item">
+                            <div class="feature-icon-wrapper">
+                                <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Eco-Friendly & Pet Safe</h4>
+                                <p>We strictly utilize certified, non-toxic, and biodegradable cleaning products to safeguard your children and pets.</p>
+                            </div>
+                        </div>
+                        <!-- Feature 3 -->
+                        <div class="feature-item">
+                            <div class="feature-icon-wrapper">
+                                <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                    <polyline points="22 4 12 14.01 9 11.01"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>100% Satisfaction Guarantee</h4>
+                                <p>If you're not completely satisfied with our work, notify us within 24 hours, and we'll reclean the area completely free.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-works-section" id="how-it-works">
+            <div class="section-header">
+                <span class="sub-heading">Three Easy Steps</span>
+                <h2 class="section-title">How It <span class="highlight-text">Works</span></h2>
+                <p class="section-desc">Booking professional cleaning has never been simpler. Follow our straightforward 3-step process.</p>
+            </div>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                <!-- Step 1 -->
+                <div class="timeline-step">
+                    <div class="step-badge">1</div>
+                    <div class="step-card">
+                        <div class="step-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="16" y1="2" x2="16" y2="6"/>
+                                <line x1="8" y1="2" x2="8" y2="6"/>
+                                <line x1="3" y1="10" x2="21" y2="10"/>
+                            </svg>
+                        </div>
+                        <h4>1. Book in 60 Seconds</h4>
+                        <p>Select your cleaning package, bedroom counts, and schedule a date online or call us directly.</p>
+                    </div>
+                </div>
+                <!-- Step 2 -->
+                <div class="timeline-step">
+                    <div class="step-badge">2</div>
+                    <div class="step-card">
+                        <div class="step-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                                <path d="m12 8-4 4h8z"/>
+                                <path d="m8 12 4 4 4-4z"/>
+                            </svg>
+                        </div>
+                        <h4>2. We Clean Spotlessly</h4>
+                        <p>Our background-checked professionals show up on time with top-tier tools and clean your home meticulously.</p>
+                    </div>
+                </div>
+                <!-- Step 3 -->
+                <div class="timeline-step">
+                    <div class="step-badge">3</div>
+                    <div class="step-card">
+                        <div class="step-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/>
+                            </svg>
+                        </div>
+                        <h4>3. Relax & Sparkle</h4>
+                        <p>Kick back, relax, and step back into a wonderfully fresh, healthy space designed for your comfort.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section">
+            <div class="section-header">
+                <span class="sub-heading">Real Feedback</span>
+                <h2 class="section-title">What Our <span class="highlight-text">Clients Say</span></h2>
+                <p class="section-desc">Don't just take our word for it. Here is what homeowners and businesses in your area think.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"I was amazed by the before/after results! The cleaning team was incredibly thorough, polite, and handled everything with zero noise while I was working from home. XYZ Cleaning is definitely my go-to choice from now on."</p>
+                    <div class="client-info">
+                        <div class="client-avatar bg-blue">S</div>
+                        <div>
+                            <h4>Sarah Jenkins</h4>
+                            <p>Home Owner</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"Our offices have never looked cleaner! Having clean desks and common areas has massively boosted team morale. They are highly flexible and clean after-hours so we never get interrupted."</p>
+                    <div class="client-info">
+                        <div class="client-avatar bg-mint">M</div>
+                        <div>
+                            <h4>Marcus Vance</h4>
+                            <p>Operations Manager</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="quote">"Fantastic deep clean! They got behind the kitchen ovens and baseboards that hadn't been scrubbed in years. The house smelled amazing and fresh, and best of all, safe for my cats!"</p>
+                    <div class="client-info">
+                        <div class="client-avatar bg-blue">E</div>
+                        <div>
+                            <h4>Elena Rostova</h4>
+                            <p>Apartment Tenant</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking / Contact Form Section -->
+        <section class="contact-section" id="contact">
+            <div class="contact-container">
+                <div class="contact-header-content">
+                    <span class="sub-heading">Get Started Today</span>
+                    <h2 class="section-title text-white">Ready for a Spotless Home?</h2>
+                    <p class="contact-desc">Fill out the quick quote booking form or call us directly. Let our professional staff handle the cleaning chore for you.</p>
+                    <div class="call-badge">
+                        <span class="phone-icon">📞</span>
+                        <div>
+                            <span>Call to speak with our support team:</span>
+                            <strong>(555) 768-4537</strong>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="booking-form-card">
+                    <h3>Book Your Spotless Clean</h3>
+                    <form id="booking-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email Address</label>
+                                <input type="email" id="form-email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-phone">Phone Number</label>
+                                <input type="tel" id="form-phone" placeholder="(555) 000-0000" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-service">Select Service</label>
+                                <select id="form-service" required>
+                                    <option value="standard">Standard Residential Clean</option>
+                                    <option value="deep" selected>Deep Clean Package</option>
+                                    <option value="office">Commercial/Office Clean</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-notes">Special Instructions or Notes</label>
+                            <textarea id="form-notes" placeholder="Please focus on the kitchen baseboards, and we have a very friendly cat..." rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="form-submit-btn">Send Booking Request</button>
+                    </form>
+                    <div class="success-message" id="form-success">
+                        <svg class="success-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                        <h4>Thank You!</h4>
+                        <p>Your cleaning request has been received. Our team will contact you shortly to confirm your booking.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0-9 9h18a6 6 0 0 0-9-9z"/>
+                        <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/>
+                        <path d="m12 12 3 4"/>
+                        <path d="m12 12-3 4"/>
+                    </svg>
+                    <span>XYZ Cleaning</span>
+                </a>
+                <p class="footer-tagline">Providing professional, reliable, and sparkling eco-friendly cleaning standards to make your life fresh, safe, and happy.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-links-group">
+                <h4>Navigation</h4>
+                <a href="#home">Home</a>
+                <a href="#before-after">Before & After</a>
+                <a href="#services">Services</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#why-us">Why Us</a>
+            </div>
+
+            <div class="footer-links-group">
+                <h4>Services</h4>
+                <a href="#services">Residential Clean</a>
+                <a href="#services">Commercial Office Clean</a>
+                <a href="#services">Deep Clean Package</a>
+                <a href="#services">Move In/Out scrubbing</a>
+            </div>
+            
+            <div class="footer-links-group">
+                <h4>Contact Info</h4>
+                <span class="contact-info-item">📍 123 Sparkle Drive, Ste 100</span>
+                <span class="contact-info-item">📧 support@xyzcleaning.com</span>
+                <span class="contact-info-item">📞 (555) 768-4537</span>
+                <span class="contact-info-item">⏰ Mon - Sat: 8:00 AM - 6:00 PM</span>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 XYZ Cleaning Services. All rights reserved. Designed for spotless vibes.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
