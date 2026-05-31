@@ -1,5 +1,5 @@
 /* -------------------------------------------------------------
-   XYZ Cleaning Interactive Functionality
+   Florida Cleaning Interactive Functionality
    Contains Sticky Nav, Before/After Slider, Pricing Calculator, 
    Mobile Navigation, and Form Submission
 ------------------------------------------------------------- */
@@ -76,14 +76,38 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
     // =========================================================
-    // 3. Drag-to-Reveal Before/After Image Slider
+    // 3. Drag-to-Reveal Before/After Image Slider & Room Tabs
     // =========================================================
     const sliderContainer = document.getElementById('before-after-slider');
     const sliderHandle = document.getElementById('slider-handle');
     const beforeImgWrapper = document.getElementById('before-img-wrap');
     const beforeImg = beforeImgWrapper.querySelector('.image-before');
+    const afterImg = sliderContainer.querySelector('.image-after');
+    const tabButtons = document.querySelectorAll('.tab-btn');
 
     let isDragging = false;
+
+    // Room Image Resources Map
+    const roomImages = {
+        kitchen: {
+            before: 'images/kitchen_before.png',
+            after: 'images/kitchen_after.png',
+            beforeAlt: 'Messy Cluttered Kitchen Before Professional Cleaning',
+            afterAlt: 'Clean Sparkling Kitchen After Professional Cleaning'
+        },
+        bathroom: {
+            before: 'images/bathroom_before.png',
+            after: 'images/bathroom_after.png',
+            beforeAlt: 'Dirty Bathroom Counter Before Professional Cleaning',
+            afterAlt: 'Sparkling Clean Bathroom Counter After Professional Cleaning'
+        },
+        office: {
+            before: 'images/office_before.png',
+            after: 'images/office_after.png',
+            beforeAlt: 'Dusty Cluttered Office Desk Before Professional Cleaning',
+            afterAlt: 'Organized Clean Office Desk After Professional Cleaning'
+        }
+    };
 
     // Keep before-image width matched to container width for perfect cover alignment
     const adjustBeforeImageSize = () => {
@@ -94,6 +118,31 @@ document.addEventListener('DOMContentLoaded', () => {
     // Run sizing initially and on resize
     adjustBeforeImageSize();
     window.addEventListener('resize', adjustBeforeImageSize);
+
+    // Tab buttons click actions
+    tabButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            tabButtons.forEach(b => b.classList.remove('active'));
+            const clickedBtn = e.currentTarget;
+            clickedBtn.classList.add('active');
+
+            const selectedRoom = clickedBtn.dataset.room;
+            const images = roomImages[selectedRoom];
+
+            // Swap image elements sources
+            afterImg.src = images.after;
+            afterImg.alt = images.afterAlt;
+            beforeImg.src = images.before;
+            beforeImg.alt = images.beforeAlt;
+
+            // Recalculate cover width
+            adjustBeforeImageSize();
+
+            // Reset slider position to center for clean transition feel
+            sliderHandle.style.left = '50%';
+            beforeImgWrapper.style.width = '50%';
+        });
+    });
 
     const startDragging = () => {
         isDragging = true;
